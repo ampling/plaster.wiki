@@ -3,7 +3,7 @@
   )___/ )(__  /(__)\ \__ \  )(   )__)  )   /
  (__)  (____)(__)(__)(___/ (__) (____)(_)\_)
 
-Whether you want to share a meme or anonymously publish texts online, pastebins get the job done. Unfortunately. any one pastebin may fail without notice. Don't let an expired TLS cert ruin the timing on your next post. Plaster allows you to maintain a list of servers. When one pastebin fails, plaster tries another and another, until you have a link to contribute.
+Whether you want to share a meme or anonymously publish texts online, pastebins get the job done. Unfortunately, any one pastebin may fail without notice. Don't let an expired TLS cert ruin the timing on your next post. Plaster allows you to maintain a list of servers. When one pastebin fails, plaster tries another and another, until you have a link to contribute.
 
 Plug-able — If you don't like our default pastebins, add your own with our native plugin system. 
 Configurable — Order plugins as preferred on a persistent configuration file.
