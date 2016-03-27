@@ -3,17 +3,18 @@
   )___/ )(__  /(__)\ \__ \  )(   )__)  )   /
  (__)  (____)(__)(__)(___/ (__) (____)(_)\_)
 
-Welcome to the plaster wiki!
+Whether you want to share a meme or anonymously publish texts online, pastebins get the job done. Unfortunately. any one pastebins may may fail without notice. Don't let an expired TLS cert ruin the timing on your next post. Plaster allows you to maintain a list of pastebins. When one pastebin fails, plaster tries another and another, until you have a link to share.
 
-## plaster
+Plug-able — If you don't like our default pastebins, add your own with our native plugin system.
+Configurable — Order your plugins anyway you like with a standard unix config file.
+Adaptable — When one pastebin fails plaster will try another.
+
+
+Plaster has other cool features.
+With the help of pyperclip, plaster sends a link straight to your clipboard.
+With the help of magic, plaster automatic sorts images and text.
+
+
+## About
 Plaster is an adaptable paste-bin client written in Python 3, 
 by Ampling Consultancy.
-
-## features
-Sometimes you just want to hit one button and be done. Plaster is 
-designed to adapt to changing network conditions so you can continue 
-your work-flow unperturbed. Use plaster in place of curl for bash 
-scripts which require configurable fail-safe options.
-
-In addition to a configuration file, plaster features a native plugin 
-system to make adding new paste-bins a simple process.
