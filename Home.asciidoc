@@ -12,7 +12,7 @@ Plaster has other cool features.
 With the help of pyperclip, plaster sends a link straight to your clipboard.
 With the help of magic, plaster automatic differentiates between images and text.
 
-Where possible, plaster attempts to follow the Unix Philosophy and sane command line tools arguments. 
+Where possible, plaster attempts to follow Unix standards and sane command line tools arguments. 
 
 ## About
 Plaster is an adaptable paste-bin client written in Python 3, 
