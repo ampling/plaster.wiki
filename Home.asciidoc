@@ -10,7 +10,7 @@ Configurable — Order your plugins on a persistent configuration file.
 
 Plaster has other cool features.
 With the help of pyperclip, plaster sends a link straight to your clipboard.
-With the help of magic, plaster automatic sorts images and text.
+With the help of magic, plaster automatic differentiates between images and text.
 
 
 ## About
